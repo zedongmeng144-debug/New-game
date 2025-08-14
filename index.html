@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>スマホインベーダー</title>
+  <style>
+    body {
+      margin: 0;
+      background: black;
+      overflow: hidden;
+      touch-action: manipulation;
+    }
+    canvas {
+      display: block;
+      background: #000;
+    }
+    #left, #right, #fire {
+      position: fixed;
+      bottom: 20px;
+      width: 80px;
+      height: 80px;
+      background: rgba(255,255,255,0.2);
+      border-radius: 50%;
+      z-index: 10;
+    }
+    #left { left: 20px; }
+    #right { left: 120px; }
+    #fire { right: 20px; }
+  </style>
+</head>
+<body>
+  <canvas id="gameCanvas" width="400" height="600"></canvas>
+  <div id="left"></div>
+  <div id="right"></div>
+  <div id="fire"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
